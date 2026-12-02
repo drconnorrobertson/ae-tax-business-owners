@@ -1,7 +1,913 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
-  "redirects": [],
+  "redirects": [
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/business-purpose-approval/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/advance-payment-trail/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/travel-date-evidence/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/expense-report-submission/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/refund-and-credit-reconciliation/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/excess-amount-return/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/payroll-exception-review/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/general-ledger-posting/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/accountable-plan-travel-advances/employee-follow-up-controls/",
+      "destination": "/planning-files/deep-dive/accountable-plan-travel-advances/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/original-vendor-receipt/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/personal-payment-evidence/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/expense-request-identifier/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/business-reimbursement-payment/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/bank-feed-duplicate-match/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/credit-and-reversal-trail/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/owner-balance-reconciliation/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/bookkeeper-correction-approval/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/next-month-duplicate-screening/",
+      "destination": "/planning-files/deep-dive/owner-reimbursement-duplicate-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/beginning-odometer-evidence/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/ending-odometer-evidence/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/trip-destination-support/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/business-purpose-description/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/commuting-boundary-review/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/personal-mile-reconciliation/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/prior-method-identification/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/reconstruction-uncertainty-log/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mileage-log-reconstruction/preparer-acceptance-record/",
+      "destination": "/planning-files/deep-dive/mileage-log-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/itemized-vendor-breakdown/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/attendee-and-role-list/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/business-discussion-evidence/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/entertainment-charge-separation/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/meal-charge-identification/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/transportation-allocation/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/employee-reimbursement-routing/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/book-coding-review/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/missing-item-request/",
+      "destination": "/planning-files/deep-dive/mixed-meal-and-entertainment-invoices/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/opening-stock-basis/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/capital-contribution-trail/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/prior-distribution-history/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/current-income-adjustments/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/nondeductible-item-mapping/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/debt-versus-stock-distinction/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/cash-distribution-reconciliation/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/form-7203-handoff/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-distribution-basis-controls/next-distribution-review-gate/",
+      "destination": "/planning-files/deep-dive/shareholder-distribution-basis-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/original-loan-agreement/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/direct-lender-identification/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/advance-payment-tracing/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/opening-debt-basis/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/prior-reduction-history/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/repayment-date-sequence/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/interest-payment-separation/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/preparer-tax-character-review/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/shareholder-loan-repayment-files/remaining-principal-confirmation/",
+      "destination": "/planning-files/deep-dive/shareholder-loan-repayment-files/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/ownership-percentage-evidence/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/policy-holder-identification/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/company-payment-trail/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/reimbursement-authorization/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/covered-person-schedule/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/payroll-inclusion-request/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/w-2-reconciliation/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/preparer-deduction-review/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/annual-provider-coordination/",
+      "destination": "/planning-files/deep-dive/owner-health-insurance-payroll-handoff/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/prior-role-description/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/current-duties-inventory/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/hours-and-responsibility-evidence/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/comparable-compensation-inputs/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/payroll-history-reconciliation/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/distribution-history-context/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/reviewer-method-documentation/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/approved-salary-implementation/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-compensation-role-changes/midyear-role-change-monitor/",
+      "destination": "/planning-files/deep-dive/owner-compensation-role-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/employee-identifier-match/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/hire-and-termination-dates/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/hours-of-service-records/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/compensation-definition-review/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/related-employer-inventory/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/ownership-attribution-inputs/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/payroll-to-census-reconciliation/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/administrator-correction-response/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/retirement-census-reconciliation/approved-funding-handoff/",
+      "destination": "/planning-files/deep-dive/retirement-census-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/plan-type-confirmation/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/administrator-estimate-version/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/approved-contribution-amount/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/funding-account-availability/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/payroll-obligation-calendar/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/estimated-tax-reservation/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/contribution-payment-evidence/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/preparer-deduction-period/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/post-funding-reconciliation/",
+      "destination": "/planning-files/deep-dive/owner-retirement-funding-cash-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/prior-forecast-baseline/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/updated-profit-bridge/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/household-income-changes/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/withholding-reconciliation/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/federal-payment-confirmations/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/state-payment-confirmations/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/timing-and-penalty-review/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/approved-revised-instructions/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/following-quarter-variance-check/",
+      "destination": "/planning-files/deep-dive/quarterly-estimated-tax-forecast-revisions/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/contract-obligation-evidence/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/deposit-payment-identification/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/refundability-conditions/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/work-completion-timeline/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/accounting-method-record/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/deferred-amount-reconciliation/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/job-cost-commitments/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/owner-cash-restriction-decision/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/period-end-balance-confirmation/",
+      "destination": "/planning-files/deep-dive/customer-deposits-and-owner-cash-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/gross-transaction-report/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/processor-fee-schedule/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/refund-activity-ledger/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/chargeback-case-records/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/reserve-opening-balance/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/reserve-release-evidence/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/settlement-date-bridge/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/bookkeeper-journal-approval/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/merchant-settlement-reconciliation/period-end-processor-balance/",
+      "destination": "/planning-files/deep-dive/merchant-settlement-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/purchase-agreement-detail/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/deposit-and-final-payment/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/delivery-confirmation/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/installation-completion/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/testing-and-readiness-evidence/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/asset-identification-record/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/prior-equipment-disposition/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/preparer-service-date-conclusion/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/fixed-asset-schedule-update/",
+      "destination": "/planning-files/deep-dive/business-equipment-purchase-cutoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/original-invoice-reference/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/original-expense-posting/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/credit-memo-description/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/refund-receipt-trail/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/replacement-item-evidence/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/reporting-period-comparison/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/book-adjustment-explanation/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/preparer-prior-year-question/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/vendor-refund-and-credit-controls/vendor-account-confirmation/",
+      "destination": "/planning-files/deep-dive/vendor-refund-and-credit-controls/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/business-activity-start/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/pre-opening-invoice-list/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/formation-service-detail/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/training-purpose-evidence/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/asset-purchase-separation/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/owner-payment-confirmation/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/company-reimbursement-decision/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/preparer-cost-category-review/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/owner-paid-startup-costs/opening-balance-sheet-handoff/",
+      "destination": "/planning-files/deep-dive/owner-paid-startup-costs/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/written-service-scope/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/work-performance-evidence/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/cost-source-schedule/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/invoice-period-definition/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/payment-trail-match/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/paying-entity-book-entry/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/receiving-entity-book-entry/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/tax-reviewer-issue-log/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/next-billing-cycle-control/",
+      "destination": "/planning-files/deep-dive/intercompany-service-charge-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/legal-entity-identification/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/owner-eligibility-facts/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/effective-date-request/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/signed-form-version/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/submission-evidence/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/agency-correspondence-tracking/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/payroll-provider-instruction/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/return-preparation-alignment/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/entity-election-implementation-tracking/acceptance-exception-follow-up/",
+      "destination": "/planning-files/deep-dive/entity-election-implementation-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/notice-type-identification/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/response-date-calendar/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/affected-entity-and-period/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/original-filing-copy/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/payment-confirmation-evidence/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/agency-balance-reconciliation/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/representation-scope-confirmation/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/approved-response-submission/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-notice-response-coordination/resolution-document-retention/",
+      "destination": "/planning-files/deep-dive/tax-notice-response-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/filed-return-inventory/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/basis-schedule-transfer/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/depreciation-schedule-transfer/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/election-statement-archive/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/open-notice-register/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/carryforward-schedule-check/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/prior-adviser-clarification/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/new-scope-acknowledgement/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/planning-files/deep-dive/tax-adviser-transition-evidence/missing-record-follow-up/",
+      "destination": "/planning-files/deep-dive/tax-adviser-transition-evidence/",
+      "permanent": true
+    },
+    {
+      "source": "/editorial-standards/",
+      "destination": "https://www.aetaxadvisors.com/editorial-policy/",
+      "permanent": true
+    }
+  ],
   "buildCommand": "node scripts/seo-production.cjs",
   "outputDirectory": "public",
   "headers": [
